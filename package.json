@@ -1,0 +1,44 @@
+{
+  "name": "employee-list",
+  "description": "Webcomponent employee-list following open-wc recommendations",
+  "license": "MIT",
+  "author": "employee-list",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "analyze": "cem analyze --litelement",
+    "start": "web-dev-server --config web-dev-server.config.js",
+    "test": " karma start --coverage",
+    "test:watch": "karma start"
+  },
+  "dependencies": {
+    "@lit/localize": "^0.12.2",
+    "@reduxjs/toolkit": "^2.9.0",
+    "@vaadin/router": "^2.0.0",
+    "lit": "^3.3.1",
+    "nanoid": "^5.1.5",
+    "pwa-helpers": "^0.9.1",
+    "redux": "^5.0.1",
+    "redux-persist": "^6.0.0",
+    "reselect": "^5.1.1"
+  },
+  "devDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.10.3",
+    "@lit/localize-tools": "^0.8.0",
+    "@open-wc/karma-esm": "^4.0.0",
+    "@open-wc/testing": "^4.0.0",
+    "@open-wc/testing-helpers": "^3.0.1",
+    "@web/dev-server": "^0.4.6",
+    "@web/test-runner": "^0.20.2",
+    "@web/test-runner-playwright": "^0.11.1",
+    "chai": "^6.0.1",
+    "karma": "^6.4.4",
+    "karma-chrome-launcher": "^3.2.0",
+    "karma-coverage": "^2.2.1",
+    "karma-mocha": "^2.0.1",
+    "mocha": "^11.7.2",
+    "puppeteer": "^24.21.0",
+    "sinon": "^21.0.0"
+  },
+  "customElements": "custom-elements.json"
+}
