@@ -30,3 +30,11 @@ For most of the tools, the configuration is in the `package.json` to reduce the 
 
 If you customize the configuration a lot, you can consider moving them to individual files.
 # EmployeeList
+
+This App created via LitElements and Redux.
+
+In this app you can create, edit and delete employees from table list. Also you can select Turkish/
+
+English language option as you desire.
+
+
