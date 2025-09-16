@@ -62,7 +62,7 @@ describe('<form-employee> onBeforeEnter branches', () => {
       name:'', lastname:'', email:'', position:''
     });
 
-    el.onBeforeEnter(); // no params branch
+    el.onBeforeEnter();
     expect(el.mode).to.equal('create');
   });
 });
